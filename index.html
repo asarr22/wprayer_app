@@ -3,249 +3,473 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Privacy Policy - WPRAYER</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <title>wprayer - Privacy Policy</title>
     <style>
-        :root {
-            --primary-color: #2d5a27; /* Prayer/Islamic Green */
-            --text-dark: #1a1a1a;
-            --text-light: #4b5563;
-            --bg-gray: #f9fafb;
-            --border-color: #e5e7eb;
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
         }
 
         body {
-            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-            line-height: 1.6;
-            color: var(--text-dark);
-            background-color: var(--bg-gray);
-            margin: 0;
-            padding: 0;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.7;
+            color: #2d3748;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 20px;
         }
 
         .container {
-            max-width: 1000px;
-            margin: 40px auto;
-            padding: 0 20px;
-            display: grid;
-            grid-template-columns: 280px 1fr;
-            gap: 40px;
-        }
-
-        /* Sidebar Navigation */
-        .sidebar {
-            position: sticky;
-            top: 40px;
-            height: fit-content;
-        }
-
-        .toc {
+            max-width: 900px;
+            margin: 0 auto;
             background: white;
-            padding: 20px;
-            border-radius: 12px;
-            border: 1px solid var(--border-color);
-            list-style: none;
-            max-height: 80vh;
-            overflow-y: auto;
+            border-radius: 16px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            overflow: hidden;
         }
 
-        .toc h4 {
-            margin-top: 0;
-            color: var(--primary-color);
-            font-size: 0.9rem;
-            text-transform: uppercase;
-            letter-spacing: 0.05em;
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 60px 40px;
+            text-align: center;
         }
 
-        .toc li {
-            margin-bottom: 8px;
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            font-weight: 700;
+            letter-spacing: -0.5px;
         }
 
-        .toc a {
-            text-decoration: none;
-            color: var(--text-light);
-            font-size: 0.85rem;
-            transition: color 0.2s;
-        }
-
-        .toc a:hover {
-            color: var(--primary-color);
-        }
-
-        /* Main Content */
-        .policy-card {
-            background: white;
-            padding: 50px;
-            border-radius: 12px;
-            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
-            border: 1px solid var(--border-color);
-        }
-
-        header {
-            border-bottom: 2px solid var(--bg-gray);
-            margin-bottom: 30px;
-            padding-bottom: 20px;
-        }
-
-        h1 {
-            margin: 0 0 10px 0;
-            font-size: 2rem;
-            color: var(--primary-color);
+        .header .subtitle {
+            font-size: 1.1em;
+            opacity: 0.95;
+            font-weight: 300;
         }
 
         .last-updated {
-            color: var(--text-light);
-            font-size: 0.9rem;
+            background: #f7fafc;
+            padding: 15px 40px;
+            border-left: 4px solid #667eea;
+            font-size: 0.9em;
+            color: #4a5568;
         }
 
-        h2 {
-            font-size: 1.25rem;
-            margin-top: 40px;
+        .content {
+            padding: 40px;
+        }
+
+        .section {
+            margin-bottom: 40px;
+        }
+
+        .section h2 {
+            color: #667eea;
+            font-size: 1.5em;
+            margin-bottom: 15px;
             padding-bottom: 10px;
-            border-bottom: 1px solid var(--border-color);
-            color: var(--primary-color);
+            border-bottom: 2px solid #e2e8f0;
+            font-weight: 600;
         }
 
-        h3 {
-            font-size: 1.1rem;
-            margin-top: 25px;
+        .section h3 {
+            color: #4a5568;
+            font-size: 1.2em;
+            margin: 20px 0 10px;
+            font-weight: 600;
         }
 
-        ul {
-            padding-left: 20px;
+        .section p {
+            margin-bottom: 15px;
+            text-align: justify;
         }
 
-        li {
+        .section ul {
+            margin: 15px 0 15px 20px;
+        }
+
+        .section li {
             margin-bottom: 10px;
-            color: var(--text-light);
+            padding-left: 10px;
+        }
+
+        .highlight-box {
+            background: #edf2f7;
+            border-left: 4px solid #667eea;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 4px;
+        }
+
+        .highlight-box.warning {
+            background: #fff5f5;
+            border-left-color: #fc8181;
+        }
+
+        .highlight-box.success {
+            background: #f0fff4;
+            border-left-color: #68d391;
         }
 
         .contact-info {
-            background: var(--bg-gray);
-            padding: 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 30px;
             border-radius: 8px;
-            border-left: 4px solid var(--primary-color);
+            margin: 30px 0;
         }
 
-        .footer-note {
-            margin-top: 50px;
-            font-style: italic;
+        .contact-info h3 {
+            color: white;
+            margin-bottom: 15px;
+        }
+
+        .contact-info p {
+            margin-bottom: 8px;
+        }
+
+        .footer {
+            background: #2d3748;
+            color: white;
             text-align: center;
-            color: var(--text-light);
+            padding: 30px 40px;
+            font-size: 0.95em;
         }
 
-        /* Responsive */
+        .footer p {
+            margin-bottom: 10px;
+        }
+
         @media (max-width: 768px) {
-            .container {
-                grid-template-columns: 1fr;
+            .header {
+                padding: 40px 20px;
             }
-            .sidebar {
-                display: none;
+
+            .header h1 {
+                font-size: 2em;
             }
-            .policy-card {
-                padding: 25px;
+
+            .content {
+                padding: 20px;
+            }
+
+            .last-updated {
+                padding: 15px 20px;
             }
         }
     </style>
 </head>
 <body>
+    <div class="container">
+        <div class="header">
+            <h1>🕌 wprayer</h1>
+            <p class="subtitle">Privacy Policy</p>
+        </div>
 
-<div class="container">
-    <aside class="sidebar">
-        <nav>
-            <ul class="toc">
-                <h4>Contents</h4>
-                <li><a href="#intro">1. Introduction</a></li>
-                <li><a href="#collection">2. Information We Collect</a></li>
-                <li><a href="#usage">3. How We Use Information</a></li>
-                <li><a href="#storage">4. Storage & Security</a></li>
-                <li><a href="#third-party">5. Third-Party Services</a></li>
-                <li><a href="#permissions">6. Permissions</a></li>
-                <li><a href="#sharing">7. Data Sharing</a></li>
-                <li><a href="#children">8. Children's Privacy</a></li>
-                <li><a href="#rights">9. Your Rights</a></li>
-                <li><a href="#contact">14. Contact Us</a></li>
-            </ul>
-        </nav>
-    </aside>
+        <div class="last-updated">
+            <strong>Last Updated:</strong> January 19, 2026
+        </div>
 
-    <main class="policy-card">
-        <header>
-            <h1>Privacy Policy</h1>
-            <p><strong>WPRAYER</strong></p>
-            <span class="last-updated">Last Updated: January 19, 2026</span>
-        </header>
-
-        <section id="intro">
-            <h2>1. INTRODUCTION</h2>
-            <p>Welcome to <strong>wprayer</strong> ("we," "our," or "us"). We are committed to protecting your privacy and ensuring transparency about how we handle your information. This Privacy Policy explains what data we collect, how we use it, and your rights regarding your personal information.</p>
-            <p>wprayer is a prayer times application that helps Muslims perform their daily prayers on time by providing accurate prayer schedules, Qibla direction, and Quran access.</p>
-        </section>
-
-        <section id="collection">
-            <h2>2. INFORMATION WE COLLECT</h2>
-            
-            <h3>2.1 Location Data</h3>
-            <ul>
-                <li>We collect your device's GPS location to calculate accurate prayer times based on your geographical position.</li>
-                <li>We use geocoding services to determine your city and country for display purposes.</li>
-                <li><strong>Location data is processed locally on your device and is not transmitted to our servers.</strong></li>
-                <li>Your last known location is stored locally on your device for faster app performance.</li>
-            </ul>
-
-            <h3>2.2 Device Sensors</h3>
-            <ul>
-                <li><strong>Compass/Magnetometer:</strong> We access your device's compass sensor to determine the Qibla (prayer) direction.</li>
-                <li>This sensor data is processed in real-time and is not stored or transmitted.</li>
-            </ul>
-
-            <h3>2.3 Locally Stored Preferences</h3>
-            <ul>
-                <li>Prayer calculation method preferences</li>
-                <li>Language and localization settings</li>
-                <li>Notification preferences</li>
-                <li>Previously calculated prayer times</li>
-                <li>Your selected location coordinates</li>
-            </ul>
-        </section>
-
-        <section id="storage">
-            <h2>4. DATA STORAGE AND SECURITY</h2>
-            <h3>4.1 Local Storage Only</h3>
-            <p><strong>ALL data collected by wprayer is stored ONLY on your device.</strong> We do NOT transmit your location, preferences, or any personal data to external servers. We do NOT maintain any cloud storage or remote databases for user data.</p>
-            
-            <h3>4.2 Data Security</h3>
-            <ul>
-                <li>Your data is protected by your device's built-in security features.</li>
-                <li>We use Android's SharedPreferences for secure local data storage.</li>
-                <li>No user authentication or account creation is required.</li>
-            </ul>
-        </section>
-
-        <section id="permissions">
-            <h2>6. PERMISSIONS REQUIRED</h2>
-            <ul>
-                <li><strong>Location Permission:</strong> Required for core functionality (Prayer times & Qibla).</li>
-                <li><strong>Notification Permission:</strong> Optional, used for prayer reminders.</li>
-                <li><strong>Exact Alarm Permission:</strong> Recommended for timely notifications.</li>
-            </ul>
-        </section>
-
-        <section id="contact">
-            <h2>14. CONTACT US</h2>
-            <div class="contact-info">
-                <p>If you have any questions, concerns, or requests regarding this Privacy Policy, please contact us at:</p>
-                <p><strong>Email:</strong>asarre6124@gmail.com<br>
-                <strong>App Name:</strong>Waqt<br>
-                <strong>Package Name:</strong> com.wprayer.waqt</p>
+        <div class="content">
+            <div class="section">
+                <h2>1. INTRODUCTION</h2>
+                <p>Welcome to wprayer ("we," "our," or "us"). We are committed to protecting your privacy and ensuring transparency about how we handle your information. This Privacy Policy explains what data we collect, how we use it, and your rights regarding your personal information.</p>
+                <p>wprayer is a prayer times application that helps Muslims perform their daily prayers on time by providing accurate prayer schedules, Qibla direction, and Quran access.</p>
             </div>
-        </section>
 
-        <p class="footer-note">By using wprayer, you acknowledge that you have read and understood this Privacy Policy and agree to its terms.</p>
-    </main>
-</div>
+            <div class="highlight-box success">
+                <strong>Privacy First:</strong> ALL data collected by wprayer is stored ONLY on your device. We do NOT transmit your location, preferences, or any personal data to external servers.
+            </div>
 
+            <div class="section">
+                <h2>2. INFORMATION WE COLLECT</h2>
+                
+                <h3>2.1 Location Data</h3>
+                <ul>
+                    <li>We collect your device's GPS location to calculate accurate prayer times based on your geographical position</li>
+                    <li>We use geocoding services to determine your city and country for display purposes</li>
+                    <li>Location data is processed locally on your device and is not transmitted to our servers</li>
+                    <li>Your last known location is stored locally on your device for faster app performance</li>
+                </ul>
+
+                <h3>2.2 Device Sensors</h3>
+                <ul>
+                    <li><strong>Compass/Magnetometer:</strong> We access your device's compass sensor to determine the Qibla (prayer) direction</li>
+                    <li>This sensor data is processed in real-time and is not stored or transmitted</li>
+                </ul>
+
+                <h3>2.3 Locally Stored Preferences</h3>
+                <ul>
+                    <li>Prayer calculation method preferences</li>
+                    <li>Language and localization settings</li>
+                    <li>Notification preferences</li>
+                    <li>Previously calculated prayer times</li>
+                    <li>Your selected location coordinates</li>
+                </ul>
+
+                <h3>2.4 Notification Data</h3>
+                <ul>
+                    <li>We schedule local notifications on your device to remind you of prayer times</li>
+                    <li>Notification content includes prayer names and times</li>
+                    <li>All notifications are generated and stored locally on your device</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>3. HOW WE USE YOUR INFORMATION</h2>
+                <p>We use the collected information solely for the following purposes:</p>
+
+                <h3>3.1 Core Functionality</h3>
+                <ul>
+                    <li>Calculate accurate prayer times based on your location</li>
+                    <li>Determine Qibla direction using your location and device compass</li>
+                    <li>Display your city and country information</li>
+                    <li>Provide localized content in your preferred language</li>
+                </ul>
+
+                <h3>3.2 Notifications</h3>
+                <ul>
+                    <li>Send timely prayer reminders at the appropriate times</li>
+                    <li>Schedule notifications up to 30 days in advance for uninterrupted service</li>
+                </ul>
+
+                <h3>3.3 User Experience</h3>
+                <ul>
+                    <li>Remember your preferences and settings</li>
+                    <li>Provide faster app performance by caching location data</li>
+                    <li>Display the Quran with your preferred settings</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>4. DATA STORAGE AND SECURITY</h2>
+
+                <h3>4.1 Local Storage Only</h3>
+                <ul>
+                    <li>ALL data collected by wprayer is stored ONLY on your device</li>
+                    <li>We do NOT transmit your location, preferences, or any personal data to external servers</li>
+                    <li>We do NOT maintain any cloud storage or remote databases for user data</li>
+                </ul>
+
+                <h3>4.2 Data Security</h3>
+                <ul>
+                    <li>Your data is protected by your device's built-in security features</li>
+                    <li>We use Android's SharedPreferences for secure local data storage</li>
+                    <li>No user authentication or account creation is required</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>5. THIRD-PARTY SERVICES</h2>
+
+                <h3>5.1 Location Services</h3>
+                <ul>
+                    <li>We use Android's native location services (Google Play Services Location API)</li>
+                    <li>Location data is processed according to Google's privacy policies</li>
+                    <li>We use geocoding services to convert coordinates to city/country names</li>
+                </ul>
+
+                <h3>5.2 Prayer Time Calculations</h3>
+                <ul>
+                    <li>We use the Adhan library (by Batoul Apps) for prayer time calculations</li>
+                    <li>This library performs calculations locally on your device</li>
+                    <li>No data is sent to external servers for calculations</li>
+                </ul>
+
+                <h3>5.3 Quran Content</h3>
+                <ul>
+                    <li>We use the quran_flutter package to display Quran text</li>
+                    <li>Quran content is bundled with the app or cached locally</li>
+                    <li>No external API calls are made for Quran content</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>6. PERMISSIONS REQUIRED</h2>
+                <p>Our app requires the following permissions:</p>
+
+                <h3>6.1 Location Permission (ACCESS_FINE_LOCATION, ACCESS_COARSE_LOCATION)</h3>
+                <ul>
+                    <li><strong>Purpose:</strong> Calculate accurate prayer times and determine Qibla direction</li>
+                    <li><strong>When:</strong> Requested when you first open the app or access prayer times/Qibla features</li>
+                    <li><strong>Required:</strong> Yes, for core functionality</li>
+                </ul>
+
+                <h3>6.2 Notification Permission (POST_NOTIFICATIONS)</h3>
+                <ul>
+                    <li><strong>Purpose:</strong> Send prayer time reminders</li>
+                    <li><strong>When:</strong> Requested when you enable prayer notifications</li>
+                    <li><strong>Required:</strong> Optional, but necessary for prayer reminders</li>
+                </ul>
+
+                <h3>6.3 Exact Alarm Permission (SCHEDULE_EXACT_ALARM)</h3>
+                <ul>
+                    <li><strong>Purpose:</strong> Ensure prayer notifications are delivered at the exact prayer time</li>
+                    <li><strong>When:</strong> Requested when you enable prayer notifications</li>
+                    <li><strong>Required:</strong> Optional, but recommended for accurate notifications</li>
+                </ul>
+
+                <h3>6.4 Sensor Access (Compass/Magnetometer)</h3>
+                <ul>
+                    <li><strong>Purpose:</strong> Determine device orientation for Qibla direction</li>
+                    <li><strong>When:</strong> Accessed when you use the Qibla finder feature</li>
+                    <li><strong>Required:</strong> Yes, for Qibla direction feature</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>7. DATA SHARING AND DISCLOSURE</h2>
+
+                <h3>7.1 No Data Sharing</h3>
+                <ul>
+                    <li>We do NOT share, sell, rent, or trade your personal information with third parties</li>
+                    <li>We do NOT use analytics or tracking services</li>
+                    <li>We do NOT display advertisements that track your behavior</li>
+                </ul>
+
+                <h3>7.2 Legal Requirements</h3>
+                <ul>
+                    <li>We may disclose information if required by law, court order, or governmental regulation</li>
+                    <li>Since all data is stored locally on your device, we have no access to your data unless you provide it to us directly</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>8. CHILDREN'S PRIVACY</h2>
+                <p>wprayer is suitable for users of all ages, including children. We do not knowingly collect personal information from children. Since all data is stored locally on the device and we do not transmit data to servers, children can use the app safely under parental guidance.</p>
+            </div>
+
+            <div class="section">
+                <h2>9. YOUR RIGHTS AND CHOICES</h2>
+
+                <h3>9.1 Access and Control</h3>
+                <ul>
+                    <li>You can view all stored preferences within the app's settings</li>
+                    <li>You can change your location, calculation method, and language at any time</li>
+                    <li>You can enable or disable notifications at any time</li>
+                </ul>
+
+                <h3>9.2 Data Deletion</h3>
+                <ul>
+                    <li>You can clear all app data by uninstalling the application</li>
+                    <li>You can clear cached data through your device's app settings</li>
+                    <li>Uninstalling the app will permanently delete all locally stored data</li>
+                </ul>
+
+                <h3>9.3 Permission Management</h3>
+                <ul>
+                    <li>You can revoke location or notification permissions at any time through your device settings</li>
+                    <li>Revoking location permission will prevent prayer time calculations</li>
+                    <li>Revoking notification permission will disable prayer reminders</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>10. DATA RETENTION</h2>
+                <ul>
+                    <li>Data is retained on your device until you uninstall the app or clear app data</li>
+                    <li>Prayer time schedules are recalculated and updated automatically</li>
+                    <li>No data is retained on external servers as we do not collect or transmit data</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>11. INTERNATIONAL USERS</h2>
+                <p>wprayer can be used worldwide. Since all data processing occurs locally on your device:</p>
+                <ul>
+                    <li>No cross-border data transfers occur</li>
+                    <li>Your data remains in your physical possession</li>
+                    <li>No data residency concerns apply</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>12. CHANGES TO THIS PRIVACY POLICY</h2>
+                <p>We may update this Privacy Policy from time to time to reflect changes in our practices or for legal, operational, or regulatory reasons. We will notify you of any material changes by:</p>
+                <ul>
+                    <li>Updating the "Last Updated" date at the top of this policy</li>
+                    <li>Displaying a notice within the app (for significant changes)</li>
+                </ul>
+                <p>We encourage you to review this Privacy Policy periodically.</p>
+            </div>
+
+            <div class="section">
+                <h2>13. OPEN SOURCE AND TRANSPARENCY</h2>
+                <p>wprayer is committed to transparency. Our app uses open-source libraries and follows privacy-by-design principles:</p>
+                <ul>
+                    <li>No hidden data collection</li>
+                    <li>No tracking or analytics</li>
+                    <li>No user accounts or cloud storage</li>
+                    <li>All processing happens on your device</li>
+                </ul>
+            </div>
+
+            <div class="contact-info">
+                <h3>14. CONTACT US</h3>
+                <p>If you have any questions, concerns, or requests regarding this Privacy Policy or our data practices, please contact us at:</p>
+                <p><strong>Email:</strong> [YOUR EMAIL ADDRESS]</p>
+                <p><strong>App Name:</strong> wprayer</p>
+                <p><strong>Package Name:</strong> com.wprayer.waqt</p>
+            </div>
+
+            <div class="section">
+                <h2>15. LEGAL BASIS FOR PROCESSING (GDPR)</h2>
+                <p>For users in the European Economic Area (EEA), our legal basis for processing your data is:</p>
+                <ul>
+                    <li><strong>Consent:</strong> You provide explicit consent when granting location and notification permissions</li>
+                    <li><strong>Legitimate Interest:</strong> Providing core app functionality (prayer times and Qibla direction)</li>
+                </ul>
+                <p>You have the right to:</p>
+                <ul>
+                    <li>Withdraw consent at any time</li>
+                    <li>Access your data (stored locally on your device)</li>
+                    <li>Delete your data (by uninstalling the app)</li>
+                    <li>Object to processing (by revoking permissions)</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>16. CALIFORNIA PRIVACY RIGHTS (CCPA)</h2>
+                <p>For California residents:</p>
+                <ul>
+                    <li>We do not sell your personal information</li>
+                    <li>We do not share your information with third parties for marketing purposes</li>
+                    <li>You have the right to request deletion of your data (by uninstalling the app)</li>
+                    <li>Since data is stored locally, you have complete control over your information</li>
+                </ul>
+            </div>
+
+            <div class="highlight-box warning">
+                <h2>17. DISCLAIMER</h2>
+                <p>wprayer provides prayer times and Qibla direction based on astronomical calculations and device sensors. While we strive for accuracy:</p>
+                <ul>
+                    <li>Prayer times are calculated using standard Islamic methods</li>
+                    <li>Qibla direction depends on device compass accuracy</li>
+                    <li>We recommend verifying with local Islamic authorities</li>
+                    <li>We are not responsible for any inaccuracies in calculations or sensor readings</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>18. ACKNOWLEDGMENTS</h2>
+                <p>This app uses the following third-party libraries and services:</p>
+                <ul>
+                    <li>Adhan (Batoul Apps) - Prayer time calculations</li>
+                    <li>Google Play Services - Location services</li>
+                    <li>Flutter Compass - Compass functionality</li>
+                    <li>Geolocator - Location access</li>
+                    <li>Geocoding - Reverse geocoding</li>
+                    <li>quran_flutter - Quran content display</li>
+                </ul>
+                <p>Each library may have its own privacy policy and terms of use.</p>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p><strong>By using wprayer, you acknowledge that you have read and understood this Privacy Policy and agree to its terms.</strong></p>
+            <p>Thank you for trusting wprayer with your prayer time needs.</p>
+        </div>
+    </div>
 </body>
 </html>
